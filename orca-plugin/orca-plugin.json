@@ -15,7 +15,9 @@
       {
         "id": "aidlc",
         "title": "AI-DLC",
-        "icon": "layers",
+        "icon": {
+          "path": "M14.2 3.3A9 9 0 0 1 19.6 7.2M21.0 11.4A9 9 0 0 1 18.9 17.8M15.4 20.3A9 9 0 0 1 8.6 20.3M5.1 17.8A9 9 0 0 1 3.0 11.4M4.4 7.2A9 9 0 0 1 9.8 3.3M12 10.5a1.5 1.5 0 1 0 0 3a1.5 1.5 0 1 0 0 -3"
+        },
         "entry": "src/panel.tsx",
         "ui": "components"
       }
@@ -40,5 +42,6 @@
       "kind": "notifications:show"
     }
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "icon.png"
 }

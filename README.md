@@ -1,5 +1,7 @@
 # AI-DLC visualizers
 
+<img src="orca-plugin/icon.png" alt="" width="96">
+
 See where an [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows) workflow stands, and when it
 is waiting on you. An unofficial project, not affiliated with AWS. Built and tried against AI-DLC
 2.12.0; it reads the files that version writes, so a later release may need changes.
