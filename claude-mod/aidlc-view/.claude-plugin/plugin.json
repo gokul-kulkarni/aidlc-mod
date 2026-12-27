@@ -1,1 +1,7 @@
-{ "name": "aidlc-view", "version": "0.1.0", "description": "Live pane and status line for AWS AI-DLC workflows", "types": "./types/index.d.ts" }
+{
+  "name": "aidlc-view",
+  "version": "0.1.0",
+  "description": "Live pane and status line for AWS AI-DLC workflows",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

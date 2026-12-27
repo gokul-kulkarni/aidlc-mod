@@ -39,5 +39,6 @@
     {
       "kind": "notifications:show"
     }
-  ]
+  ],
+  "license": "MIT"
 }

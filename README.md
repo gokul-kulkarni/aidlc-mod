@@ -39,3 +39,7 @@ Both use the same parser and turn rule, from `orca-plugin/src/`. After editing t
 orca plugin test ./orca-plugin
 claude plugin test ./claude-mod/aidlc-view
 ```
+
+## License
+
+[MIT](LICENSE)
