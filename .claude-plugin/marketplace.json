@@ -1,0 +1,5 @@
+{
+  "name": "aidlc-mod",
+  "owner": { "name": "gokul-kulkarni" },
+  "plugins": [{ "name": "aidlc-view", "source": "./claude-mod/aidlc-view" }]
+}

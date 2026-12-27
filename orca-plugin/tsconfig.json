@@ -1,0 +1,5 @@
+{
+  "extends": "./.orca/types/tsconfig.json",
+  "compilerOptions": { "lib": ["es2023", "dom"] },
+  "include": ["src"]
+}

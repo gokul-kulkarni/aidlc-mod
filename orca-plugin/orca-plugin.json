@@ -1,0 +1,43 @@
+{
+  "manifestVersion": 2,
+  "id": "aidlc",
+  "name": "AI-DLC",
+  "version": "0.2.0",
+  "description": "See where AWS AI-DLC stands in every workspace, when it is waiting on you, and open the files it wrote.",
+  "engines": {
+    "orca": ">=1.4.300"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "aidlc",
+        "title": "AI-DLC",
+        "icon": "layers",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "aidlc",
+        "text": "AI-DLC",
+        "icon": "layers",
+        "alignment": "left"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "workspace:write"
+    },
+    {
+      "kind": "notifications:show"
+    }
+  ]
+}
