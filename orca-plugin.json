@@ -3,7 +3,7 @@
   "id": "aidlc",
   "name": "AI-DLC",
   "version": "0.2.0",
-  "description": "See where AWS AI-DLC stands in every workspace, when it is waiting on you, and open the files it wrote.",
+  "description": "Unofficial AWS AI-DLC viewer: stages, files and when it is waiting on you, in every local workspace. Workspace write access is used only to switch workspace and open files.",
   "engines": {
     "orca": ">=1.4.300"
   },
@@ -43,5 +43,6 @@
     }
   ],
   "license": "MIT",
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "repository": "https://github.com/gokul-kulkarni/aidlc-mod"
 }

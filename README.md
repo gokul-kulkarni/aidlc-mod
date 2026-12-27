@@ -1,6 +1,6 @@
 # AI-DLC visualizers
 
-<img src="orca-plugin/icon.png" alt="" width="96">
+<img src="icon.png" alt="" width="96">
 
 See where an [AWS AI-DLC](https://github.com/awslabs/aidlc-workflows) workflow stands, and when it
 is waiting on you. An unofficial project, not affiliated with AWS. Built and tried against AI-DLC
@@ -24,8 +24,7 @@ A sidebar panel with stages, files and activity, a status bar item and desktop n
 across local workspaces. Questions and artifacts open in Orca's editor. Needs Orca 1.4.300 or later.
 
 ```sh
-git clone https://github.com/gokul-kulkarni/aidlc-mod
-orca plugin install ./aidlc-mod/orca-plugin
+orca plugin install gokul-kulkarni/aidlc-mod
 ```
 
 Orca lists the access it asks for and the command to approve it. It runs its own Node process with
@@ -34,14 +33,19 @@ workspace write access to switch workspace and open files.
 
 ## Development
 
-Both use the same parser and turn rule, from `orca-plugin/src/`. After editing them:
-`cp orca-plugin/src/{core,review,turn}.ts claude-mod/aidlc-view/hooks/`
+Both use the same parser and turn rule, from `src/`. After editing them:
+`cp src/{core,review,turn}.ts claude-mod/aidlc-view/hooks/`
 
 ```sh
-orca plugin test ./orca-plugin
+orca plugin test ./src   # not `.`, which would also pick up the mod's tests
 claude plugin test ./claude-mod/aidlc-view
 ```
 
 ## License
 
 [MIT](LICENSE)
+
+## Layout
+
+The Orca plugin is the repository root (`orca-plugin.json`, `src/`, `sample/`), as Orca requires
+for listing. The Claude Code mod is in `claude-mod/aidlc-view/`.

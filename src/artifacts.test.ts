@@ -1,11 +1,12 @@
 import { assert, mockHost, mountWorker, test } from 'orca/testing'
 import { readFile } from 'node:fs/promises'
+import { fileURLToPath } from 'node:url'
 import { listArtifacts } from './artifacts.ts'
 import { countQuestions, groupLabel, label, toReview } from './review.ts'
 import * as main from './worker'
 
 test('lists documents with questions first for review, without engine bookkeeping', async () => {
-  const found = await listArtifacts(`${process.cwd()}/sample`, 'default', '261227-sample-video')
+  const found = await listArtifacts(fileURLToPath(new URL('../sample', import.meta.url)), 'default', '261227-sample-video')
   assert.deepEqual(found.map(a => a.name).toSorted(), ['evidence.md', 'practices-discovery-questions.md'])
   assert.equal(toReview(found, 'practices-discovery')[0]!.isQuestions, true)
   assert.equal(toReview(found, 'user-stories').length, 0)
@@ -32,7 +33,7 @@ test('nothing the panel loads imports Node', async () => {
   const visit = async (file: string): Promise<void> => {
     if (seen.has(file)) return
     seen.add(file)
-    const text = await readFile(`${process.cwd()}/src/${file}`, 'utf8')
+    const text = await readFile(new URL(file, import.meta.url), 'utf8')
     // `import type` is erased when Orca transpiles, so it loads nothing.
     for (const [, from] of text.matchAll(/^import (?!type )[^;]*?from '([^']+)'/gm)) {
       assert.ok(!from!.startsWith('node:'), `${file} imports ${from}`)
