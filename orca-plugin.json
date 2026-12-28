@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "aidlc",
   "name": "AI-DLC",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Unofficial AWS AI-DLC viewer: stages, files and when it is waiting on you, in every local workspace. Workspace write access is used only to switch workspace and open files.",
   "engines": {
     "orca": ">=1.4.300"
@@ -44,5 +44,11 @@
   ],
   "license": "MIT",
   "icon": "icon.png",
+  "screenshots": [
+    {
+      "path": "screenshots/panel.png",
+      "alt": "Three views of the AI-DLC sidebar panel with sample data: questions waiting for an answer, the list of stage files, and a stage awaiting approval."
+    }
+  ],
   "repository": "https://github.com/gokul-kulkarni/aidlc-mod"
 }

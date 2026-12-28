@@ -8,6 +8,8 @@ is waiting on you. An unofficial project, not affiliated with AWS. Built and tri
 
 Both views only read `aidlc/`; neither writes to your project.
 
+![The Orca panel with sample data: questions waiting, stage files, and an approval](screenshots/panel.png)
+
 ## Claude Code mod
 
 A pane (`/aidlc-pane`), a status line and a toast. At a Claude Code terminal prompt:
